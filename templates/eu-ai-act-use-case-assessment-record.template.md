@@ -67,8 +67,8 @@ Complete only where the matrix or case facts indicate a possible trigger. Link t
 |---|---|---|
 | Article 4 AI literacy | | |
 | Article 50 transparency duty | | |
-| Article 27 FRIA | | |
-| GDPR DPIA or other privacy assessment | | |
+| Article 27 FRIA (if Article 27 applies; see [FRIA template](eu-ai-act-fundamental-rights-impact-assessment.template.md)) | | |
+| GDPR DPIA (if required under GDPR Article 35; see [DPIA template](gdpr-data-protection-impact-assessment.template.md)) or other privacy assessment | | |
 | GPAI-related role or obligation | | |
 | Other provision or sector law | | |
 
