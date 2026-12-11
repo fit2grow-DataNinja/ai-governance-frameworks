@@ -12,7 +12,7 @@ Build a practical AI governance knowledge base and portfolio that shows how fram
 1. Repository README and source-handling approach.
 2. A source register identifying primary sources, versions/dates, and their role.
 3. Concise framework orientation pages for NIST AI RMF and the EU AI Act.
-4. A reusable EU AI Act project-evaluation matrix.
+4. A reusable EU AI Act Framework Application Matrix template.
 5. A reusable project-screening record.
 6. A use-cases area reserved for future governance use-cases.
 

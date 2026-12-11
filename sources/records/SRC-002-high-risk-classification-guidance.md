@@ -39,7 +39,7 @@ The Commission published draft classification guidelines and consulted on them. 
 
 ## Follow-up
 
-- Related repository documents: `working-documents/eu-ai-act-project-evaluation-matrix.md`; `sources/source-register.md`
+- Related repository documents: `templates/eu-ai-act-framework-application-matrix.template.md`; `sources/source-register.md`
 - Decision: Revise document
 - Recheck trigger: Publication of final guidance or new Commission material.
 - Next review date: At the next source review or before project application.

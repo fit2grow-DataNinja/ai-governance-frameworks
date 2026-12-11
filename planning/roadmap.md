@@ -51,7 +51,7 @@ The detailed workflow is in the [NIST documentation-development approach](../wor
 
 1. **Complete (24 Nov 2026):** Confirmed NIST AI RMF 1.0 remains the published baseline, revision is in progress, and the Playbook update will follow.
 2. **Complete (24 Nov 2026):** Indexed all 72 Core subcategories and recorded the Profiles concepts for contextual tailoring and current/target comparison. The first draft uses a complete reference catalog with reasoned project-level selection.
-3. **Drafts created (24 Nov 2026):** [NIST application matrix](../working-documents/nist-ai-rmf-application-matrix-draft.md) and [project assessment record](../templates/nist-ai-rmf-project-assessment-record.template.md), derived from NIST sources; Playbook content is labeled voluntary.
+3. **Drafts created (24 Nov 2026):** [NIST AI RMF Framework Application Matrix template](../templates/nist-ai-rmf-framework-application-matrix.template.md) and [project assessment record](../templates/nist-ai-rmf-project-assessment-record.template.md), derived from NIST sources; Playbook content is labeled voluntary.
 4. **Complete (24 Nov 2026):** Reviewed source fidelity and usability; see the [draft review log](../working-documents/nist-ai-rmf-draft-review-log.md).
 5. **Complete for the initial bounded sample (24 Nov 2026):** Defined a purposive scan of Microsoft and Google DeepMind / Google, with scope and limits in the [scan note](../working-documents/nist-company-document-scan.md).
 6. **Complete for the initial sample (24 Nov 2026):** Collected four inspectable artifacts: Microsoft Responsible AI Standard v2 and Impact Assessment Template; Google Data Cards Playbook and Gemini Omni Flash Model Card.

@@ -39,7 +39,7 @@ The Commission guidance explains Article 50 transparency obligations, including 
 
 ## Follow-up
 
-- Related repository documents: `working-documents/eu-ai-act-project-evaluation-matrix.md`; `working-documents/project-screening-record-template.md`
+- Related repository documents: `templates/eu-ai-act-framework-application-matrix.template.md`; `working-documents/project-screening-record-template.md`
 - Decision: Revise document
 - Recheck trigger: Guidance revision or application to a concrete system.
 - Next review date: Before applying to a real deployment.

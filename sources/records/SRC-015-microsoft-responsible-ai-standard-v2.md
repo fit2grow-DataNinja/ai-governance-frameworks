@@ -39,7 +39,7 @@ The standard calls for impact assessment early in development, review by identif
 
 ## Follow-up
 
-- Related repository document(s): [NIST company-document scan](../../working-documents/nist-company-document-scan.md); [NIST AI RMF application matrix](../../working-documents/nist-ai-rmf-application-matrix-draft.md)
+- Related repository document(s): [NIST company-document scan](../../working-documents/nist-company-document-scan.md); [NIST AI RMF Framework Application Matrix template](../../templates/nist-ai-rmf-framework-application-matrix.template.md)
 - Decision: Use as a bounded documentary artifact and source of passage-level crosswalk examples.
 - Recheck trigger: Microsoft publishes a revised standard or changes the linked official source.
 - Next review date: Before a later version comparison or substantive reuse.

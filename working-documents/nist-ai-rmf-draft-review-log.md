@@ -10,7 +10,7 @@ The first drafts are suitable for a bounded company-document scan and use-case a
 
 ## Source-fidelity review
 
-- The [Core outcome inventory](nist-ai-rmf-core-outcome-inventory.md) and [application matrix](nist-ai-rmf-application-matrix-draft.md) cover the four NIST AI RMF 1.0 functions and all 72 subcategories (GOVERN 19, MAP 18, MEASURE 22, MANAGE 13).
+- The [Core outcome inventory](nist-ai-rmf-core-outcome-inventory.md) and [application matrix](../templates/nist-ai-rmf-framework-application-matrix.template.md) cover the four NIST AI RMF 1.0 functions and all 72 subcategories (GOVERN 19, MAP 18, MEASURE 22, MANAGE 13).
 - The matrix prompts are repository-authored summaries, not NIST text. They point readers to the official Core for full outcome language.
 - The inventory accurately distinguishes Core outcomes from voluntary, non-exhaustive Playbook suggestions.
 - Profile tailoring, use of existing published NIST profiles before project-specific tailoring, and Current/Target Profile comparison are distinguished from the repository’s own workflow. The profile search method, main-focus/sub-focus tiers, disposition labels, evidence taxonomy, and form fields are explicitly repository-created.
@@ -33,6 +33,6 @@ This review checks the draft structures and representative prompts against the o
 ## Related documents
 
 - [NIST AI RMF Core outcome inventory](nist-ai-rmf-core-outcome-inventory.md)
-- [NIST AI RMF application matrix — draft](nist-ai-rmf-application-matrix-draft.md)
+- [NIST AI RMF Framework Application Matrix template — draft](../templates/nist-ai-rmf-framework-application-matrix.template.md)
 - [NIST AI RMF project assessment record — template](../templates/nist-ai-rmf-project-assessment-record.template.md)
 - [NIST documentation-development approach](nist-ai-rmf-documentation-development-approach.md)

@@ -1,5 +1,6 @@
-# EU AI Act project-evaluation matrix
+# EU AI Act Framework Application Matrix — template
 
+**Template status:** Draft; repository-created learning and issue-spotting aid, not an official EU template.  
 **Purpose:** A structured learning and issue-spotting aid for a project.  
 **Review date:** 23 November 2026  
 **Legal text snapshot reviewed:** Consolidated Regulation (EU) 2024/1689, EUR-Lex version dated 27 July 2026, including Regulation (EU) 2026/1744. Verify EUR-Lex for later amendments before applying this aid to a real deployment.

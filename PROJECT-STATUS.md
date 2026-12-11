@@ -13,7 +13,7 @@ Build a source-grounded AI governance knowledge base and portfolio showing how f
 - Initial repository hierarchy, scope boundaries, and repository relationship documented.
 - Source register and source-review workflow established.
 - Initial NIST AI RMF and EU AI Act orientation pages added.
-- EU AI Act project-evaluation matrix and project-screening record template drafted.
+- EU AI Act Framework Application Matrix template and project-screening record template drafted.
 - Governance-specific status, roadmap, documentation standards, and source-record template added.
 
 ## Current review status
@@ -32,7 +32,7 @@ Build a source-grounded AI governance knowledge base and portfolio showing how f
 - Project-specific application, controls, decisions, and evidence belong in the relevant solution repository.
 - No governance use-case has been completed yet; the `use-cases/` directory remains reserved.
 - Rechecked the NIST source baseline on 24 November 2026: AI RMF 1.0 remains the published baseline while revision is in progress; the Playbook update will follow the revised Framework.
-- Created a complete 72-subcategory [NIST AI RMF Core outcome inventory](working-documents/nist-ai-rmf-core-outcome-inventory.md), plus the [application matrix](working-documents/nist-ai-rmf-application-matrix-draft.md) and [project assessment record](templates/nist-ai-rmf-project-assessment-record.template.md). The assessment record groups selected outcomes into Main focus and Sub-focus points while retaining a disposition for all 72; this portfolio hierarchy is not a NIST ranking or requirement.
+- Created a complete 72-subcategory [NIST AI RMF Core outcome inventory](working-documents/nist-ai-rmf-core-outcome-inventory.md), plus the [application matrix](templates/nist-ai-rmf-framework-application-matrix.template.md) and [project assessment record](templates/nist-ai-rmf-project-assessment-record.template.md). The assessment record groups selected outcomes into Main focus and Sub-focus points while retaining a disposition for all 72; this portfolio hierarchy is not a NIST ranking or requirement.
 - Completed the NIST [draft source-fidelity and usability review](working-documents/nist-ai-rmf-draft-review-log.md), including a small table-format correction.
 - Completed an initial bounded [company-document scan](working-documents/nist-company-document-scan.md) of Microsoft and Google DeepMind / Google. It inventories four artifacts, classifies their intent, and maps supported passages to NIST Core points. Findings are limited to this purposive sample and do not validate company implementation or effectiveness.
 - Added source records SRC-015–SRC-018 for the Microsoft standard and assessment template, Google Data Cards Playbook, and Google DeepMind model card; linked them from the [source register](sources/source-register.md).

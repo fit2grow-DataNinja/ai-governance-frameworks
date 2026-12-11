@@ -39,7 +39,7 @@ The pathway describes a toolkit for dataset transparency documentation. It asks 
 
 ## Follow-up
 
-- Related repository document(s): [NIST company-document scan](../../working-documents/nist-company-document-scan.md); [NIST AI RMF application matrix](../../working-documents/nist-ai-rmf-application-matrix-draft.md)
+- Related repository document(s): [NIST company-document scan](../../working-documents/nist-company-document-scan.md); [NIST AI RMF Framework Application Matrix template](../../templates/nist-ai-rmf-framework-application-matrix.template.md)
 - Decision: Include as a reusable method/toolkit, not as company implementation evidence.
 - Recheck trigger: Material update to the pathway or review of a specific Data Card artifact.
 - Next review date: Before a specific Data Card is mapped.

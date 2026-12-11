@@ -39,7 +39,7 @@ The Service Desk presents a classification sequence centered on whether the syst
 
 ## Follow-up
 
-- Related repository documents: `working-documents/eu-ai-act-project-evaluation-matrix.md`; `sources/source-register.md`
+- Related repository documents: `templates/eu-ai-act-framework-application-matrix.template.md`; `sources/source-register.md`
 - Decision: No change
 - Recheck trigger: Service Desk update or application to a real project.
 - Next review date: Before project application.

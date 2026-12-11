@@ -1,6 +1,6 @@
-# NIST AI RMF application matrix — draft
+# NIST AI RMF Framework Application Matrix — template
 
-**Status:** Working draft for review; not NIST-issued  
+**Template status:** Draft; repository-created learning aid, not NIST-issued  
 **Framework baseline:** AI RMF 1.0, NIST AI 100-1 (2023)  
 **Source status checked:** 24 November 2026; NIST says revision is in progress  
 **Companion sources:** NIST AI RMF Profiles; NIST AI RMF Playbook (voluntary suggestions)  

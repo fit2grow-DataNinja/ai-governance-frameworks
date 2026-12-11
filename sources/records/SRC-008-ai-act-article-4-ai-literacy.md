@@ -41,7 +41,7 @@ Article 4(2) assigns the Commission and Member States support roles, including p
 
 ## Follow-up
 
-- Related repository document(s): [EU AI Act orientation](../../frameworks/eu-ai-act/README.md); [project-evaluation matrix](../../working-documents/eu-ai-act-project-evaluation-matrix.md); [Phase 2 example review](../../working-documents/phase-2-example-review.md)
+- Related repository document(s): [EU AI Act orientation](../../frameworks/eu-ai-act/README.md); [project-evaluation matrix](../../templates/eu-ai-act-framework-application-matrix.template.md); [Phase 2 example review](../../working-documents/phase-2-example-review.md)
 - Decision: No change to the matrix’s legal screen; use the article as the anchor for learning and future enablement/readiness work.
 - Recheck trigger: Consolidated AI Act amendment, official change to Article 4, or new Commission/AI Board material that affects interpretation.
 - Next review date: On the next legal-source maintenance review.

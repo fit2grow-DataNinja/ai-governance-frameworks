@@ -3,7 +3,7 @@
 **Template status:** Draft; repository-created learning aid, not NIST-issued  
 **Framework baseline:** NIST AI RMF 1.0, NIST AI 100-1 (2023)  
 **Source status checked:** 24 November 2026; NIST reports revision in progress  
-**Related matrix:** [NIST AI RMF application matrix — draft](../working-documents/nist-ai-rmf-application-matrix-draft.md)  
+**Related matrix:** [NIST AI RMF Framework Application Matrix template — draft](../templates/nist-ai-rmf-framework-application-matrix.template.md)  
 **Related source index:** [NIST AI RMF Core outcome inventory](../working-documents/nist-ai-rmf-core-outcome-inventory.md)
 
 > Complete one record for a defined system or use case. This document supports a context-specific application of a voluntary risk-management framework. It does not establish legal compliance, certification, implementation effectiveness, or a NIST determination.
@@ -94,7 +94,7 @@ NIST defines use-case profiles as context-specific implementations of selected C
 
 ## 5. Core outcome review and focus hierarchy
 
-Review the complete set of 72 Core subcategories in the [application matrix](../working-documents/nist-ai-rmf-application-matrix-draft.md). Assign every subcategory a disposition. For subcategories selected for assessment, also assign a focus tier so the record distinguishes the outcomes most central to this project from outcomes that support them. These tiers and labels are repository-created; NIST does not rank or weight its outcomes this way.
+Review the complete set of 72 Core subcategories in the [application matrix](../templates/nist-ai-rmf-framework-application-matrix.template.md). Assign every subcategory a disposition. For subcategories selected for assessment, also assign a focus tier so the record distinguishes the outcomes most central to this project from outcomes that support them. These tiers and labels are repository-created; NIST does not rank or weight its outcomes this way.
 
 - **Main focus points:** selected outcomes most central to the project’s context, material risks, key decisions, or constraints.
 - **Sub-focus points:** selected outcomes that support, enable, or qualify one or more main focus points. They remain part of the assessment; “sub-focus” does not mean unreviewed or unimportant.

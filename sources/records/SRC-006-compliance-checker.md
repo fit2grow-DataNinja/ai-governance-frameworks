@@ -39,7 +39,7 @@ The Service Desk provides a beta checker intended to help users navigate questio
 
 ## Follow-up
 
-- Related repository documents: `working-documents/eu-ai-act-project-evaluation-matrix.md`; `sources/source-register.md`
+- Related repository documents: `templates/eu-ai-act-framework-application-matrix.template.md`; `sources/source-register.md`
 - Decision: No change
 - Recheck trigger: Tool update or use in a project review.
 - Next review date: Before project application.

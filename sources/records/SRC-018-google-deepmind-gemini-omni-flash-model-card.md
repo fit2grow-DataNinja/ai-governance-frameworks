@@ -39,7 +39,7 @@ The card summarizes model inputs/outputs and architecture; high-level training d
 
 ## Follow-up
 
-- Related repository document(s): [NIST company-document scan](../../working-documents/nist-company-document-scan.md); [NIST AI RMF application matrix](../../working-documents/nist-ai-rmf-application-matrix-draft.md)
+- Related repository document(s): [NIST company-document scan](../../working-documents/nist-company-document-scan.md); [NIST AI RMF Framework Application Matrix template](../../templates/nist-ai-rmf-framework-application-matrix.template.md)
 - Decision: Use as a public model-documentation example with explicit self-report/evidence limits.
 - Recheck trigger: Model-card update or a linked evaluation report selected for deeper review.
 - Next review date: Before applying this specific card to a new version or project.

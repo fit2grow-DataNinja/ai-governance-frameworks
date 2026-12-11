@@ -39,7 +39,7 @@ The Commission announced draft questionnaire/template material for the Article 2
 
 ## Follow-up
 
-- Related repository documents: `working-documents/eu-ai-act-project-evaluation-matrix.md`; `working-documents/project-screening-record-template.md`
+- Related repository documents: `templates/eu-ai-act-framework-application-matrix.template.md`; `working-documents/project-screening-record-template.md`
 - Decision: Revise document
 - Recheck trigger: Consultation outcome or final template publication.
 - Next review date: After 15 January 2027, or before project application.
