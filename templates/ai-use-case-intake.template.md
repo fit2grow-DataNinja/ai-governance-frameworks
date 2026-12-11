@@ -2,6 +2,7 @@
 
 **Template status:** Draft; repository-created intake aid, not an official framework form  
 **Purpose:** Capture the minimum shared facts for one proposed or existing AI use case and decide which focused reviews should follow. Complete once per use case; link later assessments here.
+**Source material:** [EU AI Act Framework Application Matrix](eu-ai-act-framework-application-matrix.template.md); [NIST AI RMF Framework Application Matrix](nist-ai-rmf-framework-application-matrix.template.md)
 
 > This intake does not determine legal applicability, risk classification, compliance, or NIST AI RMF outcomes. Use the linked framework-specific record when a review is selected or required.
 
@@ -17,7 +18,6 @@
 | Related project / repository / record | |
 | Planned or actual jurisdictions | |
 | Status | ☐ Proposed ☐ In progress ☐ In use ☐ Retired |
-| Source material | [EU AI Act Framework Application Matrix](eu-ai-act-framework-application-matrix.template.md); [NIST AI RMF Framework Application Matrix](nist-ai-rmf-framework-application-matrix.template.md) |
 
 ## 2. Describe the use case
 
