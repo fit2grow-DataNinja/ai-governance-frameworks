@@ -81,7 +81,7 @@ The [project assessment record](../templates/nist-ai-rmf-project-assessment-reco
 
 ## Optional company AI-governance document analysis
 
-The repository also provides an [optional company AI-governance document analysis method](nist-company-ai-governance-document-analysis.md). It may help organize a company’s publicly documented AI principles, goals or objectives, internal requirements or practices, and supporting documentation where these relationships are visible. This is a repository-created complementary analysis, not a NIST-prescribed method or an extra NIST assessment step.
+The repository also provides an [optional company AI-governance document analysis method](../templates/company-ai-governance-document-analysis.template.md). It may help organize a company’s publicly documented AI principles, goals or objectives, internal requirements or practices, and supporting documentation where these relationships are visible. This is a repository-created complementary analysis, not a NIST-prescribed method or an extra NIST assessment step.
 
 Use it only when it adds traceability. Preserve the company’s own terminology, distinguish explicit links from reviewer inference, and do not force missing layers. It may help identify relevant sources or provide documented context for a project assessment. If a source is used in a NIST record, cite the original artifact in the evidence register and state its scope and limits; the companion analysis itself is an interpretive index, not primary evidence. The NIST Core, project context, and collaborative Target Profile process remain unchanged.
 
