@@ -3,6 +3,7 @@
 **Template status:** Draft; repository-created learning aid, not NIST-issued  
 **Framework baseline:** NIST AI RMF 1.0, NIST AI 100-1 (2023), unless a later version is recorded  
 **Purpose:** Record how selected NIST AI RMF outcomes apply to one defined use case, what evidence was reviewed, and what actions or decisions follow.
+
 **Source material:** [NIST AI RMF Framework Application Matrix](nist-ai-rmf-framework-application-matrix.template.md)  
 **Start here:** Link the completed [AI use-case intake](ai-use-case-intake.template.md) and use the [NIST AI RMF Framework Application Matrix](nist-ai-rmf-framework-application-matrix.template.md).
 
