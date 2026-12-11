@@ -28,6 +28,8 @@ This repository is the central source for reusable, source-grounded AI governanc
 - **Use-case and evaluation templates**
   - [AI use-case intake](templates/ai-use-case-intake.template.md)
   - [EU AI Act assessment record](templates/eu-ai-act-use-case-assessment-record.template.md)
+  - [GDPR Data Protection Impact Assessment (DPIA)](templates/gdpr-data-protection-impact-assessment.template.md) — conditional; use when the GDPR DPIA trigger is met
+  - [EU AI Act Fundamental Rights Impact Assessment (FRIA)](templates/eu-ai-act-fundamental-rights-impact-assessment.template.md) — conditional; use only where Article 27 applies
   - [EU AI Act evaluation overview](templates/eu-ai-act-evaluation-overview.template.md)
   - [NIST AI RMF assessment record](templates/nist-ai-rmf-project-assessment-record.template.md)
   - [NIST AI RMF evaluation overview](templates/nist-ai-rmf-evaluation-overview.template.md)
