@@ -11,6 +11,10 @@ This inventory records the complete structure of the AI RMF 1.0 Core as a founda
 
 This is not a universal checklist. NIST says users may select categories and subcategories according to their needs, resources, and capabilities; functions can be applied in different orders and iteratively. The later project-specific selection must explain inclusion, adaptation, and omission in context. This inventory itself does not assign applicability, maturity, scores, controls, or evidence sufficiency.
 
+## Relationship to the Framework Application Matrix
+
+This inventory is the repository’s source-grounded index of the NIST AI RMF 1.0 Core, not a project assessment or checklist. The [NIST AI RMF Framework Application Matrix](../templates/nist-ai-rmf-framework-application-matrix.template.md) builds on this structure by adding repository-authored prompts and guidance for selecting and tailoring outcomes to a defined use case. The official [NIST AI RMF Core](https://airc.nist.gov/airmf-resources/airmf/5-sec-core/) remains authoritative for full outcome wording and meaning.
+
 ## Source baseline and interpretation
 
 | Source | What it anchors | Status checked 24 Nov 2026 |
