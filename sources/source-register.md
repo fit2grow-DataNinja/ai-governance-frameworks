@@ -5,7 +5,7 @@ This register prioritizes primary sources. The “Use” column describes how th
 
 | Source | Type / status | Used for | Notes |
 |---|---|---|---|
-| [NIST AI RMF 1.0](https://www.nist.gov/itl/ai-risk-management-framework) | Official voluntary framework | Core outcomes and framework orientation | AI RMF 1.0 is being revised. See [SRC-013](records/SRC-013-nist-ai-rmf-core-and-profiles.md) and the [Core outcome inventory](../working-documents/nist-ai-rmf-core-outcome-inventory.md) for the source baseline and complete AI RMF 1.0 structure used in planned application documents.
+| [NIST AI RMF 1.0](https://www.nist.gov/itl/ai-risk-management-framework) | Official voluntary framework | Core outcomes and framework orientation | AI RMF 1.0 is being revised. See [SRC-013](records/SRC-013-nist-ai-rmf-core-and-profiles.md) and the [Core outcome inventory](../working-documents/framework-analysis/nist-ai-rmf-core-outcome-inventory.md) for the source baseline and complete AI RMF 1.0 structure used in planned application documents.
 | [NIST AI RMF Profiles](https://airc.nist.gov/airmf-resources/airmf/6-sec-profile/) | Official excerpt from AI RMF 1.0 | Tailoring outcomes to a specific setting and comparing current/target profiles | NIST does not prescribe profile templates. See [SRC-013](records/SRC-013-nist-ai-rmf-core-and-profiles.md). |
 | [NIST AI RMF Playbook](https://airc.nist.gov/airmf-resources/playbook/) | Official companion resource; suggested actions are voluntary | Optional action suggestions aligned to Core subcategories | Not a checklist or prescribed sequence; see [SRC-014](records/SRC-014-nist-ai-rmf-playbook.md).
 | [NIST AI RMF Generative AI Profile, NIST AI 600-1](https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence) | Official NIST profile | GenAI-specific risks and suggested actions | Companion to AI RMF 1.0; see [SRC-019](records/SRC-019-nist-generative-ai-profile.md); confirm latest NIST status when updating. |
@@ -64,7 +64,7 @@ For initial learning, review a small selection of examples rather than treating 
 - [SRC-011 — VERBUND AI literacy practice](records/SRC-011-verbund-ai-literacy-practice.md)
 - [SRC-012 — OpenSky Data Systems AI literacy practice](records/SRC-012-opensky-ai-literacy-practice.md)
 
-See the [Phase 2 example review](../working-documents/phase-2-example-review.md) for the cross-case synthesis and repository decisions.
+See the [Phase 2 example review](../working-documents/research-and-examples/phase-2-example-review.md) for the cross-case synthesis and repository decisions.
 
 ## NIST application-document source records
 
@@ -82,4 +82,4 @@ See the [Phase 2 example review](../working-documents/phase-2-example-review.md)
 - [SRC-017 — Google Data Cards Playbook](records/SRC-017-google-data-cards-playbook.md)
 - [SRC-018 — Google DeepMind Gemini Omni Flash Model Card](records/SRC-018-google-deepmind-gemini-omni-flash-model-card.md)
 
-See the [NIST company-document scan](../working-documents/nist-company-document-scan.md) for the bounded sample, intent classification, passage-level crosswalk, and evidence limits. See the [NIST documentation-development approach](../working-documents/nist-ai-rmf-documentation-development-approach.md) for the overall workflow and maintenance steps.
+See the [NIST company-document scan](../working-documents/research-and-examples/nist-company-document-scan.md) for the bounded sample, intent classification, passage-level crosswalk, and evidence limits. See the [NIST documentation-development approach](../working-documents/development-methods/nist-ai-rmf-documentation-development-approach.md) for the overall workflow and maintenance steps.
