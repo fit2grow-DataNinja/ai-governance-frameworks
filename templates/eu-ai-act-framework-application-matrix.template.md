@@ -65,7 +65,7 @@ Before labelling this matrix **v1.0**, establish its release date, version, and 
 
 ## Framework-level open questions
 
-This section tracks questions about the reusable matrix and its source coverage. It is not a second project-evaluation checklist. For a specific system, record facts, role analysis, applicable provisions, conclusions, evidence, and follow-up in the [project-screening record template](project-screening-record-template.md).
+This section tracks questions about the reusable matrix and its source coverage. It is not a second project-evaluation checklist. For a specific system, record facts, role analysis, applicable provisions, conclusions, evidence, and follow-up in the [project-screening record template](../working-documents/project-screening-record-template.md).
 
 - **Guidance updates:** When the Commission publishes final high-risk classification guidelines or adopts a final Article 27 FRIA template, what changes are needed in the matrix and source records?
 - **Coverage of the supplementary checklist:** As the repository reviews additional primary sources, are the listed separate-obligation screens sufficient for a clear overview, or should another distinct screen be added?
@@ -85,4 +85,4 @@ These are repository-maintenance and scope questions. They do not prevent the ma
 7. Check other AI Act duties and separate legal questions, including data protection.
 8. Record the facts, source snapshot, exact provisions, reasoning, uncertainty, reviewer, and next action.
 
-Use the companion [project-screening record template](project-screening-record-template.md). “No issue identified” is a preliminary screening result, not a statutory risk category or assurance of compliance.
+Use the companion [project-screening record template](../working-documents/project-screening-record-template.md). “No issue identified” is a preliminary screening result, not a statutory risk category or assurance of compliance.
