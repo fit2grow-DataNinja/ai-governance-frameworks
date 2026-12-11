@@ -39,7 +39,11 @@ The Commission announced draft questionnaire/template material for the Article 2
 
 ## Follow-up
 
-- Related repository documents: `templates/eu-ai-act-framework-application-matrix.template.md`; `working-documents/project-screening-record-template.md`
+- Related repository documents: [EU AI Act Framework Application Matrix](../../templates/eu-ai-act-framework-application-matrix.template.md); [EU AI Act use-case assessment record](../../templates/eu-ai-act-use-case-assessment-record.template.md); [repository-created interim FRIA aid](../../templates/eu-ai-act-fundamental-rights-impact-assessment.template.md)
 - Decision: Revise document
 - Recheck trigger: Consultation outcome or final template publication.
 - Next review date: After 15 January 2027, or before project application.
+
+## Follow-up — 11 December 2026
+
+The Commission consultation remains open through 15 January 2027, and the announcement still identifies the questionnaire as a draft. The repository added an interim, conditional FRIA aid based on Article 27 and this announcement. It is explicitly not the official questionnaire and directs in-scope deployers to use the final Commission template once available. Recheck the consultation outcome and revise or supersede the repository aid when the official template is finalized.
