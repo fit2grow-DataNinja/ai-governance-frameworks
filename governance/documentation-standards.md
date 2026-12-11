@@ -5,6 +5,8 @@
 
 Adapted from the documentation conventions in the AI Services Portfolio. These standards apply to this governance knowledge repository; project-specific records remain authoritative in each solution repository.
 
+Portfolio-wide lifecycle and cross-repository change control are defined in the [AI Governance Documentation Lifecycle repository](https://github.com/fit2grow-DataNinja/ai-governance-documentation-lifecycle); this file continues to define this repository’s local source, evidence, and versioning conventions. See the [AI Governance Frameworks local process guide](https://github.com/fit2grow-DataNinja/ai-governance-documentation-lifecycle/blob/main/repository-processes/ai-governance-frameworks.md).
+
 ## Document conventions
 
 - Use Markdown, descriptive kebab-case filenames, clear headings, and relative links within the repository.
