@@ -22,6 +22,12 @@ This repository is the central source for reusable, source-grounded AI governanc
 - [MVP scope and boundaries](planning/mvp-scope.md)
 - [Documentation standards](governance/documentation-standards.md)
 - [Source-record template](templates/source-record.template.md)
+- **Use-case and evaluation templates**
+  - [AI use-case intake](templates/ai-use-case-intake.template.md)
+  - [EU AI Act assessment record](templates/eu-ai-act-use-case-assessment-record.template.md)
+  - [EU AI Act evaluation overview](templates/eu-ai-act-evaluation-overview.template.md)
+  - [NIST AI RMF assessment record](templates/nist-ai-rmf-project-assessment-record.template.md)
+  - [NIST AI RMF evaluation overview](templates/nist-ai-rmf-evaluation-overview.template.md)
 - [Source register and review workflow](sources/source-register.md)
 - [NIST AI Risk Management Framework](frameworks/nist-ai-rmf/README.md)
 - [NIST working-document development approach](working-documents/nist-ai-rmf-documentation-development-approach.md)
