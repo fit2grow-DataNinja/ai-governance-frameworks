@@ -32,7 +32,7 @@ For every selected subcategory, record its Current Profile state (what available
 5. proposed action, owner, timing, and decision/status, if applicable; and
 6. how the conclusion is linked to the NIST outcome and why the outcome was selected.
 
-The prompts below are repository-authored questions to help discuss the outcomes. They do not add requirements to NIST. Wording is summarized; consult the [official Core](https://airc.nist.gov/airmf-resources/airmf/5-sec-core/) for full outcome language. The [Core outcome inventory](nist-ai-rmf-core-outcome-inventory.md) provides the complete source-grounded index.
+The prompts below are repository-authored questions to help discuss the outcomes. They do not add requirements to NIST. Wording is summarized; consult the [official Core](https://airc.nist.gov/airmf-resources/airmf/5-sec-core/) for full outcome language. The [Core outcome inventory](../working-documents/nist-ai-rmf-core-outcome-inventory.md) provides the complete source-grounded index.
 
 ## GOVERN — organization-wide foundations
 
@@ -140,7 +140,7 @@ For every conclusion, state what was actually reviewed and what it supports. A p
 
 - Core and Profiles: [SRC-013](../sources/records/SRC-013-nist-ai-rmf-core-and-profiles.md)
 - Playbook: [SRC-014](../sources/records/SRC-014-nist-ai-rmf-playbook.md)
-- Complete source-grounded index: [NIST AI RMF Core outcome inventory](nist-ai-rmf-core-outcome-inventory.md)
-- Development and change-control approach: [Developing traceable NIST AI RMF working documents](nist-ai-rmf-documentation-development-approach.md)
+- Complete source-grounded index: [NIST AI RMF Core outcome inventory](../working-documents/nist-ai-rmf-core-outcome-inventory.md)
+- Development and change-control approach: [Developing traceable NIST AI RMF working documents](../working-documents/nist-ai-rmf-documentation-development-approach.md)
 
 Recheck the official NIST source baseline before finalizing this draft. A revised AI RMF triggers review of all Core mappings; a Playbook update triggers review of optional prompts derived from it. Keep a single current draft and record material changes with date, reason, affected elements, and source.
