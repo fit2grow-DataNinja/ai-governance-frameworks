@@ -24,6 +24,7 @@ This repository is the central source for reusable, source-grounded AI governanc
 - [Learning and work roadmap](planning/roadmap.md)
 - [MVP scope and boundaries](planning/mvp-scope.md)
 - [Documentation standards](governance/documentation-standards.md)
+- [Template catalogue and framework mapping](templates/README.md) — purpose, applicability, and framework relationship for every template
 - [Source-record template](templates/source-record.template.md)
 - **Use-case and evaluation templates**
   - [AI use-case intake](templates/ai-use-case-intake.template.md)
