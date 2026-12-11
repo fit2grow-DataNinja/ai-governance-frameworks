@@ -1,8 +1,7 @@
 # EU AI Act use-case assessment record — template
 
 **Template status:** Draft; repository-created learning and issue-spotting aid, not an official EU form or legal opinion  
-**Purpose:** Record the project-specific reasoning and evidence for EU AI Act provisions identified through the [EU AI Act Framework Application Matrix](eu-ai-act-framework-application-matrix.template.md).
-
+**Purpose:** Record the project-specific reasoning and evidence for EU AI Act provisions identified through the [EU AI Act Framework Application Matrix](eu-ai-act-framework-application-matrix.template.md).  
 **Source material:** [EU AI Act Framework Application Matrix](eu-ai-act-framework-application-matrix.template.md)  
 **Start here:** Link the completed [AI use-case intake](ai-use-case-intake.template.md). Reuse its facts and record only additions or changes here.
 
