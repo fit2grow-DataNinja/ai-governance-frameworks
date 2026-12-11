@@ -30,6 +30,7 @@ This repository is the central source for reusable, source-grounded AI governanc
   - [NIST AI RMF evaluation overview](templates/nist-ai-rmf-evaluation-overview.template.md)
 - [Source register and review workflow](sources/source-register.md)
 - [NIST AI Risk Management Framework](frameworks/nist-ai-rmf/README.md)
+- [Working-documents index](working-documents/README.md) — purpose and use of supporting research and development records
 - [NIST working-document development approach](working-documents/nist-ai-rmf-documentation-development-approach.md)
 - [Optional company AI-governance document analysis template](templates/company-ai-governance-document-analysis.template.md) — a complementary, non-NIST method for tracing visible links among company-stated AI principles, goals or objectives, internal requirements or practices, and supporting documents, without requiring every layer.
 - [EU AI Act](frameworks/eu-ai-act/README.md)
