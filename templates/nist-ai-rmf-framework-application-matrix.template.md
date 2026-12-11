@@ -3,7 +3,8 @@
 **Template status:** Draft; repository-created learning aid, not NIST-issued  
 **Framework baseline:** AI RMF 1.0, NIST AI 100-1 (2023)  
 **Source status checked:** 24 November 2026; NIST says revision is in progress  
-**Companion sources:** NIST AI RMF Profiles; NIST AI RMF Playbook (voluntary suggestions)  
+**Companion sources:** NIST AI RMF Profiles; NIST AI RMF Playbook (voluntary suggestions)
+**Repository basis:** [NIST AI RMF Core outcome inventory](../working-documents/nist-ai-rmf-core-outcome-inventory.md) — a source-grounded index and concise summary of the official Core’s 72 subcategories. This matrix builds on that inventory with use-case application prompts and tailoring guidance; consult the official Core for authoritative wording.  
 **Purpose:** Help a reviewer select and reason about relevant AI RMF outcomes for one defined system or use case.
 
 ## How to use this matrix
