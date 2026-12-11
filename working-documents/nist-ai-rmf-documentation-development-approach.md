@@ -13,6 +13,10 @@ Develop two reusable NIST working documents:
 
 The documents may use a layout familiar from the EU AI Act matrix and screening template, but their purpose is different. The EU documents help identify potentially applicable legal duties. NIST documents will support a reasoned application of a voluntary risk-management framework; they do not classify legal obligations or determine compliance.
 
+## Portfolio change control
+
+This document describes the NIST-specific development and maintenance approach. The portfolio-wide lifecycle, change-impact analysis, and cross-repository change record are maintained in the [AI Governance Documentation Lifecycle repository](https://github.com/fit2grow-DataNinja/ai-governance-documentation-lifecycle); the [AI Governance Frameworks local process guide](https://github.com/fit2grow-DataNinja/ai-governance-documentation-lifecycle/blob/main/repository-processes/ai-governance-frameworks.md) maps this repository’s existing source and review practices to that process.
+
 ## Source basis and limits
 
 - **NIST AI RMF Core:** the framework anchor for outcomes organized through GOVERN, MAP, MEASURE, and MANAGE. GOVERN is cross-cutting. The Core provides outcomes and actions, not a mandatory checklist or ordered sequence.
