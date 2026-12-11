@@ -4,7 +4,7 @@
 **Framework baseline:** AI RMF 1.0, NIST AI 100-1 (2023)  
 **Source status checked:** 24 November 2026; NIST says revision is in progress  
 **Companion sources:** NIST AI RMF Profiles; NIST AI RMF Playbook (voluntary suggestions)  
-**Repository basis:** [NIST AI RMF Core outcome inventory](../working-documents/nist-ai-rmf-core-outcome-inventory.md) — a source-grounded index and concise summary of the official Core’s 72 subcategories. This matrix builds on that inventory with use-case application prompts and tailoring guidance; consult the official Core for authoritative wording.  
+**Repository basis:** [NIST AI RMF Core outcome inventory](../working-documents/framework-analysis/nist-ai-rmf-core-outcome-inventory.md) — a source-grounded index and concise summary of the official Core’s 72 subcategories. This matrix builds on that inventory with use-case application prompts and tailoring guidance; consult the official Core for authoritative wording.  
 **Purpose:** Help a reviewer select and reason about relevant AI RMF outcomes for one defined system or use case.
 
 ## How to use this matrix
@@ -33,7 +33,7 @@ For every selected subcategory, record its Current Profile state (what available
 5. proposed action, owner, timing, and decision/status, if applicable; and
 6. how the conclusion is linked to the NIST outcome and why the outcome was selected.
 
-The prompts below are repository-authored questions to help discuss the outcomes. They do not add requirements to NIST. Wording is summarized; consult the [official Core](https://airc.nist.gov/airmf-resources/airmf/5-sec-core/) for full outcome language. The [Core outcome inventory](../working-documents/nist-ai-rmf-core-outcome-inventory.md) provides the complete source-grounded index.
+The prompts below are repository-authored questions to help discuss the outcomes. They do not add requirements to NIST. Wording is summarized; consult the [official Core](https://airc.nist.gov/airmf-resources/airmf/5-sec-core/) for full outcome language. The [Core outcome inventory](../working-documents/framework-analysis/nist-ai-rmf-core-outcome-inventory.md) provides the complete source-grounded index.
 
 ## GOVERN — organization-wide foundations
 
@@ -141,7 +141,7 @@ For every conclusion, state what was actually reviewed and what it supports. A p
 
 - Core and Profiles: [SRC-013](../sources/records/SRC-013-nist-ai-rmf-core-and-profiles.md)
 - Playbook: [SRC-014](../sources/records/SRC-014-nist-ai-rmf-playbook.md)
-- Complete source-grounded index: [NIST AI RMF Core outcome inventory](../working-documents/nist-ai-rmf-core-outcome-inventory.md)
-- Development and change-control approach: [Developing traceable NIST AI RMF working documents](../working-documents/nist-ai-rmf-documentation-development-approach.md)
+- Complete source-grounded index: [NIST AI RMF Core outcome inventory](../working-documents/framework-analysis/nist-ai-rmf-core-outcome-inventory.md)
+- Development and change-control approach: [Developing traceable NIST AI RMF working documents](../working-documents/development-methods/nist-ai-rmf-documentation-development-approach.md)
 
 Recheck the official NIST source baseline before finalizing this draft. A revised AI RMF triggers review of all Core mappings; a Playbook update triggers review of optional prompts derived from it. Keep a single current draft and record material changes with date, reason, affected elements, and source.
