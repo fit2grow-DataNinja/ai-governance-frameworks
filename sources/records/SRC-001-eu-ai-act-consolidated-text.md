@@ -39,7 +39,7 @@ The Regulation sets prohibited practices, classification routes for high-risk sy
 
 ## Follow-up
 
-- Related repository documents: `templates/eu-ai-act-framework-application-matrix.template.md`; `working-documents/project-screening-record-template.md`
+- Related repository documents: [EU AI Act Framework Application Matrix](../../templates/eu-ai-act-framework-application-matrix.template.md); [EU AI Act use-case assessment record](../../templates/eu-ai-act-use-case-assessment-record.template.md); conditional [GDPR DPIA](../../templates/gdpr-data-protection-impact-assessment.template.md) and [Article 27 FRIA](../../templates/eu-ai-act-fundamental-rights-impact-assessment.template.md) aids
 - Decision: Revise document
 - Recheck trigger: Later amendment, corrigendum, guidance update, or concrete project assessment.
 - Next review date: Before applying to a real deployment.
